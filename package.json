@@ -1,0 +1,22 @@
+{
+  "name": "pdfunlock",
+  "version": "1.0.0",
+  "description": "CLI to remove passwords from PDF files",
+  "type": "module",
+  "bin": {
+    "pdfunlock": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js"
+  },
+  "dependencies": {
+    "muhammara": "^6.0.5"
+  },
+  "devDependencies": {
+    "@mapbox/node-pre-gyp": "^2.0.0"
+  },
+  "trustedDependencies": [
+    "muhammara"
+  ],
+  "license": "MIT"
+}
